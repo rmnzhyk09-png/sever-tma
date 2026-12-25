@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Платье с контрастной аппликацией «Неон»">
+<rect width="400" height="500" fill="#eee8df"/>
+<circle cx="200" cy="184" r="132" fill="#ffffff" opacity=".36"/>
+<ellipse cx="200" cy="425" rx="105" ry="14" fill="#5e5147" opacity=".14"/>
+<path d="M174 112 L151 136 L139 195 L165 204 L178 151Z" fill="#d7a7b4" stroke="#5f5148" stroke-width="2"/>
+<path d="M226 112 L249 136 L261 195 L235 204 L222 151Z" fill="#d7a7b4" stroke="#5f5148" stroke-width="2"/>
+<path d="M174 111 Q200 127 226 111 L235 143 L230 212 M166 215 L137 374 Q200 393 263 374 L234 215Z L170 212 L165 143Z" fill="#d7a7b4" stroke="#5f5148" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M172 111 Q200 136 228 111" fill="none" stroke="#444b52" stroke-width="6"/>
+<path d="M200 135 L200 365" stroke="#745f55" stroke-width="1.8" opacity=".5"/>
+<path d="M173 246 Q200 258 227 246" fill="none" stroke="#444b52" stroke-width="4"/>
+<text x="200" y="475" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#756d65">Платье с контрастной аппликацией «Неон»</text>
+</svg>

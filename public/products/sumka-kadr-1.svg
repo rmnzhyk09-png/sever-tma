@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Сумка через плечо «Контур»">
+<rect width="400" height="500" fill="#f7f4ef"/>
+<circle cx="200" cy="184" r="132" fill="#ffffff" opacity=".36"/>
+<ellipse cx="200" cy="425" rx="105" ry="14" fill="#5e5147" opacity=".14"/>
+<path d="M155 178 Q200 125 245 178" fill="none" stroke="#5c493e" stroke-width="12" stroke-linecap="round"/>
+<path d="M137 168 L263 168 L276 337 Q200 354 124 337Z" fill="#9b7256" stroke="#5c493e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M124 246 Q200 260 276 246" fill="none" stroke="#a33d57" stroke-width="4"/>
+<path d="M145 185 L141 321 M255 185 L259 321" stroke="#e7d8ca" stroke-width="2" opacity=".55"/>
+<rect x="185" y="235" width="30" height="22" rx="4" fill="none" stroke="#a33d57" stroke-width="3"/>
+<text x="200" y="475" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#756d65">Сумка через плечо «Контур»</text>
+</svg>

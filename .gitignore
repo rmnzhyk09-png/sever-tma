@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+dist/
+dist-ssr/
+
+# local env & secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+
+# deployment
+.vercel/
+
+# logs / editor / os
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# playwright artifacts
+test-results/
+playwright-report/

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Свитер с высоким воротом «Линия»">
+<rect width="400" height="500" fill="#eee8df"/>
+<circle cx="200" cy="184" r="132" fill="#ffffff" opacity=".36"/>
+<ellipse cx="200" cy="425" rx="105" ry="14" fill="#5e5147" opacity=".14"/>
+<path d="M160 128 L127 154 L112 235 L146 245 L164 173Z" fill="#b5a390" stroke="#5f5148" stroke-width="2"/>
+<path d="M240 128 L273 154 L288 235 L254 245 L236 173Z" fill="#b5a390" stroke="#5f5148" stroke-width="2"/>
+<path d="M160 126 Q200 143 240 126 L257 173 L253 341 M135 350 Q200 367 265 350 L259 385 Q200 400 141 385Z L147 341 L143 173Z" fill="#b5a390" stroke="#5f5148" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M165 126 Q200 164 235 126" fill="none" stroke="#26384a" stroke-width="9"/>
+<path d="M152 355 Q200 370 248 355" fill="none" stroke="#26384a" stroke-width="3" opacity=".8"/>
+<path d="M176 190 L176 335 M200 194 L200 340 M224 190 L224 335" stroke="#e9e0d6" stroke-width="2" opacity=".55"/>
+<text x="200" y="475" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#756d65">Свитер с высоким воротом «Линия»</text>
+</svg>
