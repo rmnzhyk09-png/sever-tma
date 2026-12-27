@@ -21,3 +21,6 @@ Thumbs.db
 # playwright artifacts
 test-results/
 playwright-report/
+
+.vercel
+.env*
